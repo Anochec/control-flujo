@@ -43,7 +43,7 @@ function validarFormulario(datos) {
 
 // --- Ejemplo 1: Datos correctos ---
 validarFormulario({
-  nombre: "Ignacio Carrera",
+  nombre: "Ignacio ",
   email: "ignacio@example.com",
   edad: 25,
   password: "Seguro123"
